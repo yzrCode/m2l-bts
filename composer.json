@@ -1,0 +1,13 @@
+{
+    "name": "asnl/m2l-bts",
+    "description": "Espace membre de l'AS Nancy Lorraine (projet BTS SIO SLAM)",
+    "require": {
+        "php": ">=8.1"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.5"
+    },
+    "scripts": {
+        "test": "phpunit tests"
+    }
+}

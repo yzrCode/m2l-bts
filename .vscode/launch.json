@@ -1,0 +1,25 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Lancer le site avec Xdebug",
+            "type": "php",
+            "request": "launch",
+            "program": "${workspaceFolder}\\public\\index.php",
+            "cwd": "${workspaceFolder}",
+            "runtimeExecutable": "C:\\wamp64\\bin\\php\\php8.4.15\\php.exe",
+            "runtimeArgs": [
+                "-S",
+                "127.0.0.1:8000",
+                "-t",
+                "${workspaceFolder}\\public"
+            ],
+            "port": 9003,
+            "serverReadyAction": {
+                "pattern": "Development Server \\(http://127\\.0\\.0\\.1:8000\\) started",
+                "uriFormat": "http://127.0.0.1:8000",
+                "action": "openExternally"
+            }
+        }
+    ]
+}

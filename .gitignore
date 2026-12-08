@@ -1,0 +1,14 @@
+# Identifiants de la base de données
+/app/Config/config.php
+
+# Dépendances installées par Composer (PHPUnit)
+/vendor/
+
+# Fichiers de l'éditeur et du système
+.vscode/*
+!.vscode/
+.vscode/*
+!.vscode/launch.json
+.idea/
+.DS_Store
+Thumbs.db
